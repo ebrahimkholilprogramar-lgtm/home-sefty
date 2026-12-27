@@ -42,6 +42,11 @@ jobs:
           echo "dir=$DIR" >> "$GITHUB_OUTPUT"
           echo "Android project found: $DIR"
 
+      - name: Setup Gradle 8.9
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
       - name: Configure Android SDK & Licenses
         shell: bash
         run: |
